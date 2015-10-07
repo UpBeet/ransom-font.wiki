@@ -6,5 +6,5 @@
 *  [sfnt2woff & woff2sfnt converters](http://people.mozilla.org/~jkew/woff/)
 *  [TypeSupply](https://github.com/typesupply)
     includes woffTool which is a collection of command line tools for verifying and examining WOFF files
- * [Tiny-inflate](https://github.com/devongovett/tiny-inflate) used by Nodebox/OpenType to decompress WOFF fonts which are compressed openType formats.
+* [Tiny-inflate](https://github.com/devongovett/tiny-inflate) used by Nodebox/OpenType to decompress WOFF fonts which are compressed openType formats.
  
